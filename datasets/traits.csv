@@ -1,0 +1,23 @@
+crop,trait,code,trait_name,unit,source
+maize,DTA,DTA,Days to anthesis,days,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+maize,DTS,DTS,Days to silking,days,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+maize,PH,PH,Plant height,cm,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3982682/
+maize,EH,EH,Ear height,cm,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3982682/
+maize,ASI,ASI,Anthesis–silking interval,days,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+maize,ERN,ERN,Ear row number,rows,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+maize,KN,KN,Kernel number,kernels,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+maize,TKW,TKW,Total kernel weight,,https://genome.cshlp.org/content/suppl/2024/09/12/gr.279027.124.DC1/Supplemental_Material.pdf#page=29
+faba,flowering_time,FT,Days from sowing to flowering in 50% of plants,days,"https://doi.org/10.5281/zenodo.13908861 | https://doi.org/10.1186/s13059-026-04181-0 (Additional file 2, Table S6)"
+faba,pod_length,PL,Dry pod length,cm,"https://doi.org/10.5281/zenodo.13908861 | https://doi.org/10.1186/s13059-026-04181-0 (Additional file 2, Table S6)"
+faba,plant_height_at_maturity,PHM,Plant height at maturity,cm,"https://doi.org/10.5281/zenodo.13908861 | https://doi.org/10.1186/s13059-026-04181-0 (Additional file 2, Table S6)"
+faba,seed_yield,SY,Seed yield,g/m²,"https://doi.org/10.5281/zenodo.13908861 | https://doi.org/10.1186/s13059-026-04181-0 (Additional file 2, Table S6)"
+apple,Color_over,FSC,Red overcolor of fruit skin,ordinal score (0–5),https://doi.org/10.5281/zenodo.14191209 | https://doi.org/10.1093/hr/uhae319
+apple,Fruit_number,FN,Fruit number per tree,fruits/tree,https://doi.org/10.5281/zenodo.14191209 | https://doi.org/10.1093/hr/uhae319
+apple,Sugar,SC,Soluble solids content,°Brix,https://doi.org/10.5281/zenodo.14191209 | https://doi.org/10.1093/hr/uhae319
+wheat,heading,HD,Heading date at 90% spike emergence,,https://doi.org/10.1093/gigascience/giaf051
+wheat,height_final,FH,Final plant height,m,https://doi.org/10.1093/gigascience/giaf051
+wheat,yield,GY,Grain yield,t/ha,https://doi.org/10.1093/gigascience/giaf051
+rice,PH,PH,Plant height from soil surface to flag leaf tip,cm,https://doi.org/10.5061/dryad.x69p8czn8
+rice,DTF,DTF,Days from sowing to 50% heading,days,https://doi.org/10.5061/dryad.x69p8czn8
+rice,GY,GY,Grain yield,kg/ha,https://doi.org/10.5061/dryad.x69p8czn8
+rice,PHR,PHR,Proportion of head rice recovery (whole milled kernels),%,https://doi.org/10.5061/dryad.x69p8czn8

@@ -1,0 +1,199 @@
+{
+  "crop": "maize",
+  "dtype": "float32",
+  "orientation": "markers_by_material",
+  "material_ids_sha256": "fbf23fecc959da241ebea7c0f0aa500c66deb48a0ced33086cfa8bc68d50bedc",
+  "views": {
+    "position": {
+      "materials": 5036,
+      "markers": 24583,
+      "annotations": "position_variants.csv.gz",
+      "annotations_sha256": "a1ed877a23a13caca89c63ddb86d6f3f46a0bd7cc6cb4838d7e242655bb11277",
+      "parts": [
+        {
+          "path": "position_000000_004368.npz",
+          "start": 0,
+          "stop": 4368,
+          "sha256": "76475bbe816f01cfebce98a3e0442431b26597e9ae69d8a6baa57924dbcba516",
+          "bytes": 3596053
+        },
+        {
+          "path": "position_004368_008736.npz",
+          "start": 4368,
+          "stop": 8736,
+          "sha256": "0698eedb74a4bad80bdbc536a78afac025d36bc9340942c09fc75800f671d4ab",
+          "bytes": 3689464
+        },
+        {
+          "path": "position_008736_013104.npz",
+          "start": 8736,
+          "stop": 13104,
+          "sha256": "75f199a6e3996ac9058558b47dfdef000f1f21cc3c32d269dcc55f94bb74e854",
+          "bytes": 3564222
+        },
+        {
+          "path": "position_013104_017472.npz",
+          "start": 13104,
+          "stop": 17472,
+          "sha256": "c73677a185a74db43f8c5ca37a03d56ba86684a800ed140de244160625f8cb71",
+          "bytes": 3570989
+        },
+        {
+          "path": "position_017472_021840.npz",
+          "start": 17472,
+          "stop": 21840,
+          "sha256": "6de2ead7b64de4a3ff4e393593468fdac4147ce46b7f239f8794cfc804611374",
+          "bytes": 3651153
+        },
+        {
+          "path": "position_021840_024583.npz",
+          "start": 21840,
+          "stop": 24583,
+          "sha256": "c4118bcfdf89c20b857ca979c40b7eb0642392517c78e191193b87ab87b16b5d",
+          "bytes": 2343069
+        }
+      ]
+    },
+    "marker": {
+      "materials": 5036,
+      "markers": 80000,
+      "annotations": "marker_variants.csv.gz",
+      "annotations_sha256": "fb6bfd098cf81c0ae522052ae5187ddb6f3ec5165e41e9bce8a57289a592ef6f",
+      "parts": [
+        {
+          "path": "marker_000000_004368.npz",
+          "start": 0,
+          "stop": 4368,
+          "sha256": "8b714355ce2d8db7b1b25add6c403b8251c58c522b40e5184e997a0372c609b2",
+          "bytes": 5925643
+        },
+        {
+          "path": "marker_004368_008736.npz",
+          "start": 4368,
+          "stop": 8736,
+          "sha256": "8efd8a33b3bc3cfb8a4c26833767fe7af80ac976cca31e80cab49c20b23aa121",
+          "bytes": 5768684
+        },
+        {
+          "path": "marker_008736_013104.npz",
+          "start": 8736,
+          "stop": 13104,
+          "sha256": "726a700292872f8182907ece1998253839fef3e65356c6d54008d9ee4a051e03",
+          "bytes": 5761727
+        },
+        {
+          "path": "marker_013104_017472.npz",
+          "start": 13104,
+          "stop": 17472,
+          "sha256": "0ec95c2719e2e6c183eb5d51f516934394b4292f983aa541d7a2e870b9942b93",
+          "bytes": 5886959
+        },
+        {
+          "path": "marker_017472_021840.npz",
+          "start": 17472,
+          "stop": 21840,
+          "sha256": "c91501e12f52e612ddaa3f2502bec2a825e455c18ac8090ed0e6258e03c6bf48",
+          "bytes": 6068119
+        },
+        {
+          "path": "marker_021840_026208.npz",
+          "start": 21840,
+          "stop": 26208,
+          "sha256": "59ec35df5c8566ed122e8f3d4e10ba58618124b70f0d5c35c36c2437095e6452",
+          "bytes": 5846037
+        },
+        {
+          "path": "marker_026208_030576.npz",
+          "start": 26208,
+          "stop": 30576,
+          "sha256": "31595ceaccb80574bb9317aa6c5fdb57ea0733bc506d89dd32fc39ee6289b4c1",
+          "bytes": 5977941
+        },
+        {
+          "path": "marker_030576_034944.npz",
+          "start": 30576,
+          "stop": 34944,
+          "sha256": "3a0f9e81ed754d274b618b485d07ebeb1844acda8e7befd13b110b6b019bbe7d",
+          "bytes": 5810468
+        },
+        {
+          "path": "marker_034944_039312.npz",
+          "start": 34944,
+          "stop": 39312,
+          "sha256": "ddaa5eddbb1f567d08021634ca0d14f3c03030c48fb6cc455da4374ff4c1718b",
+          "bytes": 5986766
+        },
+        {
+          "path": "marker_039312_043680.npz",
+          "start": 39312,
+          "stop": 43680,
+          "sha256": "bb8ce1577fd7afac00293e7f6d89cf8b0e9aac2640fa7802715d4fec220a310d",
+          "bytes": 5835808
+        },
+        {
+          "path": "marker_043680_048048.npz",
+          "start": 43680,
+          "stop": 48048,
+          "sha256": "fb078eb5b964c1e486b09941ff0ba4470eac38f7b29b8c1240c2e6987a0f4622",
+          "bytes": 5871237
+        },
+        {
+          "path": "marker_048048_052416.npz",
+          "start": 48048,
+          "stop": 52416,
+          "sha256": "4f0f4cc70884450852e52b3e9ef32982f2380d7d6b573064954a9e4179a48612",
+          "bytes": 5809051
+        },
+        {
+          "path": "marker_052416_056784.npz",
+          "start": 52416,
+          "stop": 56784,
+          "sha256": "7b2a7ab4e98aa1eed95b8323a9eb78b0c47adc3dbe1b1ee84710955937e8b83a",
+          "bytes": 5949820
+        },
+        {
+          "path": "marker_056784_061152.npz",
+          "start": 56784,
+          "stop": 61152,
+          "sha256": "a5b4e1233a6cc698aa98939bff3e83169f4626c88c9f6723ea06b074b62b9c63",
+          "bytes": 6110050
+        },
+        {
+          "path": "marker_061152_065520.npz",
+          "start": 61152,
+          "stop": 65520,
+          "sha256": "210ccf6d0bd82583657422ac09e99a5b40eec060642276b145543c9802b8330e",
+          "bytes": 5943546
+        },
+        {
+          "path": "marker_065520_069888.npz",
+          "start": 65520,
+          "stop": 69888,
+          "sha256": "0396838ed1ed69681c7d1ed8fc127041858ef5c129ec41daf95709eeccd646c7",
+          "bytes": 5870070
+        },
+        {
+          "path": "marker_069888_074256.npz",
+          "start": 69888,
+          "stop": 74256,
+          "sha256": "da440b6abffc3bcff68f87791437411ae7cb242ccfdb1d21cb66d01151563887",
+          "bytes": 5965114
+        },
+        {
+          "path": "marker_074256_078624.npz",
+          "start": 74256,
+          "stop": 78624,
+          "sha256": "c4b3693a02ddde3740ff85cf200ff7330019b388694cef1d89a6b1b6df865d32",
+          "bytes": 5772474
+        },
+        {
+          "path": "marker_078624_080000.npz",
+          "start": 78624,
+          "stop": 80000,
+          "sha256": "e426427b5bcd8f5a415d1c66695785b0e12dcd89eee861f5311325e17b8baff7",
+          "bytes": 1920771
+        }
+      ]
+    }
+  }
+}

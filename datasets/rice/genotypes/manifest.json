@@ -1,0 +1,52 @@
+{
+  "crop": "rice",
+  "dtype": "float32",
+  "orientation": "markers_by_material",
+  "material_ids_sha256": "011322ac5c6e7a2cf71690c9f4c0ce7cacc22a9b8a6d598569d5f42200ecb24b",
+  "views": {
+    "position": {
+      "materials": 449,
+      "markers": 8114,
+      "annotations": "position_variants.csv.gz",
+      "annotations_sha256": "a1a5db8ef19e8dab62fe877f14757096ec4790a8eb4e92ea748b186b6fd15500",
+      "parts": [
+        {
+          "path": "position_000000_008114.npz",
+          "start": 0,
+          "stop": 8114,
+          "sha256": "8d91d7eedb2b8103a1fd34d576bde423dd6e230b9bfb11dee2a7d531b91e7891",
+          "bytes": 459726
+        }
+      ]
+    },
+    "marker": {
+      "materials": 449,
+      "markers": 42708,
+      "annotations": "marker_variants.csv.gz",
+      "annotations_sha256": "76d7b36753392a8bf4f080ba8dc1299ef3b2f46c8d853fec1cea49bb367ef3f0",
+      "parts": [
+        {
+          "path": "marker_000000_016000.npz",
+          "start": 0,
+          "stop": 16000,
+          "sha256": "f4bb770f4c3609acc05ece8e2cefe2b31094ef42f180e70d7e5bc8083628b35f",
+          "bytes": 910340
+        },
+        {
+          "path": "marker_016000_032000.npz",
+          "start": 16000,
+          "stop": 32000,
+          "sha256": "d3ac34f8747968cdeaf432ad1076068437fe6c5c4aed15d51bc8b93889f5dd8b",
+          "bytes": 816311
+        },
+        {
+          "path": "marker_032000_042708.npz",
+          "start": 32000,
+          "stop": 42708,
+          "sha256": "7dc57de849fa2ec9d600c32d27e8a7ae7d0d6b4a46bde70387b8b56de1b9b8aa",
+          "bytes": 554399
+        }
+      ]
+    }
+  }
+}

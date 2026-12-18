@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "notes": "Private research review only. The five crop folders cover 22 crop–trait pairs. File listings under files describe the upstream sources. All package paths are relative to this manifest. The data providers retain their respective terms.",
+  "crops": {
+    "maize": {
+      "title": "Maize NAM phenotypes and environments with Panzea ZeaGBSv2.7 imputed V5 genotypes (AGPv4)",
+      "landing_page": "https://github.com/LTibbs/MaizeNAMplasticity/tree/953649cb5f389685e0ecb84a0d5b5f87b52f26ea/data",
+      "genotype_page": "https://cbsusrv04.tc.cornell.edu/users/panzea/download.aspx?filegroupid=4",
+      "license": null,
+      "article": "https://doi.org/10.1101/gr.279027.124",
+      "files": [
+        {
+          "name": "11Env_meta_table",
+          "size_bytes": 507,
+          "checksum": "git-blob-sha1:924b022f4316bad3f54596464346cb724241c568",
+          "url": "https://raw.githubusercontent.com/LTibbs/MaizeNAMplasticity/953649cb5f389685e0ecb84a0d5b5f87b52f26ea/data/11Env_meta_table"
+        },
+        {
+          "name": "11Envs_envParas_DAP150",
+          "size_bytes": 179814,
+          "checksum": "git-blob-sha1:bfc490f4510703651399a29b0e22b850f2bb6ae1",
+          "url": "https://raw.githubusercontent.com/LTibbs/MaizeNAMplasticity/953649cb5f389685e0ecb84a0d5b5f87b52f26ea/data/11Envs_envParas_DAP150"
+        },
+        {
+          "name": "traits_ori_full",
+          "size_bytes": 6059117,
+          "checksum": "git-blob-sha1:928466ae66181a803b663ad5eea4c5350400c855",
+          "url": "https://raw.githubusercontent.com/LTibbs/MaizeNAMplasticity/953649cb5f389685e0ecb84a0d5b5f87b52f26ea/data/traits_ori_full"
+        },
+        {
+          "name": "ZeaGBSv27_publicSamples_imputedV5_AGPv4-181023.vcf.gz",
+          "checksum": "md5:c31ec4ed23935a6d33fa30b639f3309c",
+          "landing_page": "https://cbsusrv04.tc.cornell.edu/users/panzea/download.aspx?filegroupid=4"
+        }
+      ],
+      "creators": [
+        "Laura E. Tibbs-Cortes",
+        "Tingting Guo",
+        "Carson M. Andorf",
+        "Xianran Li",
+        "Jianming Yu"
+      ],
+      "publication_year": 2024,
+      "version_note": "MaizeNAMplasticity reference commit 953649cb5f389685e0ecb84a0d5b5f87b52f26ea and Panzea ZeaGBS v2.7 imputed V5, AGPv4 coordinates.",
+      "license_note": "Redistribution terms for the source tables and marker views are unconfirmed. The article license applies to the article.",
+      "changes": "We matched 5,036 samples to genotype calls, retained eight traits, averaged available replicates per line and environment, and aligned 150 daily rows per environment. We used two processed SNP views.",
+      "phenotype_origin": "https://www.panzea.org/phenotypes",
+      "genotype_article": "https://doi.org/10.1371/journal.pone.0090346",
+      "weather_origins": [
+        "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/",
+        "https://earlywarning.usgs.gov/fews/product/81"
+      ],
+      "subset": {
+        "trait_codes": [
+          "DTA",
+          "DTS",
+          "PH",
+          "EH",
+          "ASI",
+          "ERN",
+          "KN",
+          "TKW"
+        ],
+        "materials": 5036,
+        "phenotypes": "maize/phenotypes.csv",
+        "weather": "maize/weather.csv",
+        "samples": "maize/samples.csv",
+        "genotypes": "maize/genotypes/",
+        "position_snps": 24583,
+        "variance_snps": 80000
+      }
+    },
+    "faba": {
+      "title": "Genotypic and phenotypic data for the ProFaba diverse panel of faba bean accessions",
+      "doi": "10.5281/zenodo.13908861",
+      "landing_page": "https://doi.org/10.5281/zenodo.13908861",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "article": "https://doi.org/10.1186/s13059-026-04181-0",
+      "files": [
+        {
+          "name": "final_profaba_db.txt",
+          "size_bytes": 2814442,
+          "checksum": "md5:39756425e29f776e63d0be8791a315d4",
+          "url": "https://zenodo.org/api/records/13908861/files/final_profaba_db.txt/content"
+        },
+        {
+          "name": "ProFaba_chrAll_QUAL20_MQ20_2snp_miss20_het0.1_maf0.05_SNPnames.vcf.gz",
+          "size_bytes": 32835556,
+          "checksum": "md5:f731ac0c8c6ef61afe0bc6b6c0c87911",
+          "url": "https://zenodo.org/api/records/13908861/files/ProFaba_chrAll_QUAL20_MQ20_2snp_miss20_het0.1_maf0.05_SNPnames.vcf.gz/content"
+        }
+      ],
+      "creators": [
+        "Elesandro Bornhofen",
+        "Troels W. Mouritzen",
+        "Sheila Alves",
+        "Thomas Ramsay Robertson-Shersby-Harvie",
+        "Cathrine Kiel Skovbjerg",
+        "Alex Windhorst",
+        "Hailin Zhang",
+        "Thilani B. Jayakody",
+        "Jean-Bernard Magnin-Robert",
+        "Grégoire Aubert",
+        "Matthieu Floriot",
+        "Camille Guiziou",
+        "Olaf Sass",
+        "Gregor Welna",
+        "Ignacio Solís",
+        "Linda K. Nielsen",
+        "Natalia Gutiérrez",
+        "Murukarthick Jayakodi",
+        "Frederick L. Stoddard",
+        "Donal Martin O'Sullivan",
+        "Ana M. Torres",
+        "Wolfgang Link",
+        "Nadim Tayeh",
+        "Luc Janss",
+        "Stig U. Andersen"
+      ],
+      "publication_year": 2024,
+      "version_note": "Zenodo v1, record 13908861",
+      "changes": "We standardized identifiers and trait names, retained 222 VCF-matched accessions and averaged available scores per accession, trial and trait. Weather comes from NASA POWER. We extended short windows to 150 days and estimated daily minimum temperature from the mean and maximum.",
+      "subset": {
+        "trait_codes": [
+          "FT",
+          "PL",
+          "PHM",
+          "SY"
+        ],
+        "materials": 222,
+        "phenotypes": "faba/phenotypes.csv",
+        "weather": "faba/weather.csv",
+        "samples": "faba/samples.csv",
+        "genotypes": "faba/genotypes/",
+        "position_snps": 28931,
+        "variance_snps": 80000
+      },
+      "weather_source": {
+        "name": "NASA POWER Daily Point API",
+        "windows": "weather_windows.json",
+        "terms": "https://registry.opendata.aws/nasa-power/",
+        "reference": "https://power.larc.nasa.gov/docs/referencing/"
+      }
+    },
+    "apple": {
+      "title": "Phenotypic, weather, soil, and imputed genomic data for the apple REFPOP",
+      "doi": "10.5281/zenodo.14191209",
+      "landing_page": "https://doi.org/10.5281/zenodo.14191209",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "article": "https://doi.org/10.1093/hr/uhae319",
+      "files": [
+        {
+          "name": "Weather_raw.xlsx",
+          "size_bytes": 6626118,
+          "checksum": "md5:4e8405de14ffbaef744716afb92fd1a3",
+          "url": "https://zenodo.org/api/records/14191209/files/Weather_raw.xlsx/content"
+        },
+        {
+          "name": "SNPs_final_2022.fam",
+          "size_bytes": 11818,
+          "checksum": "md5:0145b8e0582c846b0080cf76c06c9610",
+          "url": "https://zenodo.org/api/records/14191209/files/SNPs_final_2022.fam/content"
+        },
+        {
+          "name": "SNPs_final_2022.bim",
+          "size_bytes": 9152231,
+          "checksum": "md5:54a428c46cfc23f590a8914125757194",
+          "url": "https://zenodo.org/api/records/14191209/files/SNPs_final_2022.bim/content"
+        },
+        {
+          "name": "SNPs_final_2022.bed",
+          "size_bytes": 40634029,
+          "checksum": "md5:9477d96da1c4c2a1052a227d6de10b95",
+          "url": "https://zenodo.org/api/records/14191209/files/SNPs_final_2022.bed/content"
+        },
+        {
+          "name": "Pheno_raw.xlsx",
+          "size_bytes": 2359147,
+          "checksum": "md5:2f50915721af43e06d4591c3a23b7b6c",
+          "url": "https://zenodo.org/api/records/14191209/files/Pheno_raw.xlsx/content"
+        }
+      ],
+      "creators": [
+        "Michaela Jung",
+        "Carles Quesada-Traver",
+        "Morgane Roth",
+        "Maria Jose Aranzana",
+        "Hélène Muranty",
+        "Marijn Rymenants",
+        "Walter Guerra",
+        "Elias Holzknecht",
+        "Nicole Pradas",
+        "Lidia Lozano",
+        "Frédérique Didelot",
+        "François Laurens",
+        "Steven Yates",
+        "Bruno Studer",
+        "Giovanni AL Broggini",
+        "Andrea Patocchi"
+      ],
+      "publication_year": 2024,
+      "version_note": "Zenodo record 14191209",
+      "changes": "Five locations over 2018–2022. We averaged replicate measurements by genotype and environment. We summarized hourly weather by day of year, retained days 1–365, interpolated gaps, set the missing precipitation channel to zero and derived proxy features.",
+      "subset": {
+        "trait_codes": [
+          "FSC",
+          "FN",
+          "SC"
+        ],
+        "materials": 534,
+        "phenotypes": "apple/phenotypes.csv",
+        "weather": "apple/weather.csv",
+        "samples": "apple/samples.csv",
+        "genotypes": "apple/genotypes/",
+        "position_snps": 17458,
+        "variance_snps": 80000
+      }
+    },
+    "rice": {
+      "title": "Instituto Nacional de Investigación Agropecuaria (INIA) Rice Breeding Program Historical Dataset",
+      "doi": "10.5061/dryad.x69p8czn8",
+      "landing_page": "https://doi.org/10.5061/dryad.x69p8czn8",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "article": "https://doi.org/10.1002/csc2.20955",
+      "dryad_version_id": 248051,
+      "files": [
+        {
+          "name": "GenomicInformation.txt",
+          "size_bytes": 59126027,
+          "checksum": "sha256:d5ca3cba8f7e66bb50bbfea038698ddbf109c0f9c346845420a3807751733608",
+          "url": "https://datadryad.org/api/v2/files/2465927/download"
+        },
+        {
+          "name": "Lines.txt",
+          "size_bytes": 1006798,
+          "checksum": "sha256:644417788d35a4e236e084ecc24a230c9ed13c5896befdd052409470e6fed4f6",
+          "url": "https://datadryad.org/api/v2/files/2465924/download"
+        },
+        {
+          "name": "Phenotypes.txt",
+          "size_bytes": 9293354,
+          "checksum": "sha256:8e587890c3d5d479f4f43b7202eb365c4b866f4fe6f15c5d709ff2bc3eb33d0b",
+          "url": "https://datadryad.org/api/v2/files/2465928/download"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 11866,
+          "checksum": "sha256:da3cee8cee3121dc1f90c8b86604a070eda7bc4e2215b6106329235e0488ea52",
+          "url": "https://datadryad.org/api/v2/files/2465930/download"
+        },
+        {
+          "name": "SNPs.txt",
+          "size_bytes": 1387621,
+          "checksum": "sha256:e00be78a14c446de7f5ed5996542719ddd54cb3b63bd74653298c9da1477196a",
+          "url": "https://datadryad.org/api/v2/files/2465925/download"
+        },
+        {
+          "name": "Trials.txt",
+          "size_bytes": 64317,
+          "checksum": "sha256:2a75b0b5488fd243093bb4f6178e31142c0f42e8e739f58130782529f7dc103a",
+          "url": "https://datadryad.org/api/v2/files/2465926/download"
+        }
+      ],
+      "creators": [
+        "Inés Rebollo",
+        "Sheila Scheffel",
+        "Pedro Blanco",
+        "Federico Molina",
+        "Sebastián Martínez",
+        "Gonzalo Carracelas",
+        "Fernando Pérez de Vida",
+        "Juan E. Rosas"
+      ],
+      "publication_year": 2023,
+      "version_note": "Dryad version 5, ID 248051",
+      "changes": "We selected 449 Tropical Japonica lines, grouped by harvest year, site and exact sowing date and averaged available plot observations. We aligned 150 days of NASA POWER weather from each sowing date and computed derived weather features.",
+      "subset": {
+        "trait_codes": [
+          "PH",
+          "DTF",
+          "GY",
+          "PHR"
+        ],
+        "materials": 449,
+        "phenotypes": "rice/phenotypes.csv",
+        "weather": "rice/weather.csv",
+        "samples": "rice/samples.csv",
+        "genotypes": "rice/genotypes/",
+        "position_snps": 8114,
+        "variance_snps": 42708
+      },
+      "weather_source": {
+        "name": "NASA POWER Daily Point API",
+        "windows": "weather_windows.json",
+        "terms": "https://registry.opendata.aws/nasa-power/",
+        "reference": "https://power.larc.nasa.gov/docs/referencing/"
+      }
+    },
+    "wheat": {
+      "title": "The FIP 1.0 Data Set: Highly Resolved Annotated Image Time Series of 4,000 Wheat Plots Grown in Six Years",
+      "landing_page": "https://huggingface.co/datasets/mikeboss/FIP1/tree/main/data",
+      "doi": "10.3929/ethz-b-000697773",
+      "article": "https://doi.org/10.1093/gigascience/giaf051",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "files": [
+        {
+          "name": "test_environment-00000-of-00001.parquet"
+        },
+        {
+          "name": "test_genotype-00000-of-00001.parquet"
+        },
+        {
+          "name": "test_genotype_environment-00000-of-00001.parquet"
+        },
+        {
+          "name": "test_plot-00000-of-00001.parquet"
+        },
+        {
+          "name": "train-00000-of-00007.parquet"
+        },
+        {
+          "name": "train-00001-of-00007.parquet"
+        },
+        {
+          "name": "train-00002-of-00007.parquet"
+        },
+        {
+          "name": "train-00003-of-00007.parquet"
+        },
+        {
+          "name": "train-00004-of-00007.parquet"
+        },
+        {
+          "name": "train-00005-of-00007.parquet"
+        },
+        {
+          "name": "train-00006-of-00007.parquet"
+        },
+        {
+          "name": "validation-00000-of-00002.parquet"
+        },
+        {
+          "name": "validation-00001-of-00002.parquet"
+        }
+      ],
+      "creators": [
+        "Mike Boss",
+        "Lukas Roth",
+        "Norbert Kirchgessner"
+      ],
+      "publication_year": 2024,
+      "version_note": "FIP 1.0, mikeboss/FIP1 Parquet distribution, exact snapshot unknown",
+      "changes": "We retained the 312 marker-matched anonymized IDs, averaged raw endpoints by experiment and ID, and aggregated hourly weather to daily features for the first 150 days from sowing. No confidential breeding-panel marker data are included.",
+      "original_record": {
+        "title": "FIP 1.0 data",
+        "license": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "landing_page": "https://doi.org/10.3929/ethz-b-000697773"
+      },
+      "subset": {
+        "trait_codes": [
+          "HD",
+          "FH",
+          "GY"
+        ],
+        "materials": 312,
+        "phenotypes": "wheat/phenotypes.csv",
+        "weather": "wheat/weather.csv",
+        "samples": "wheat/samples.csv",
+        "genotypes": "wheat/genotypes/",
+        "position_snps": 9314,
+        "variance_snps": 18845
+      }
+    }
+  },
+  "scope": {
+    "access": "private",
+    "crop_trait_pairs": 22,
+    "phenotype_columns": 218,
+    "traits": "traits.csv",
+    "tasks": "tasks.csv",
+    "cohorts": "cohorts.csv",
+    "weather_windows": "weather_windows.json",
+    "attribution": "ATTRIBUTION.md",
+    "splits": [
+      "splits/m1.csv",
+      "splits/m2.csv"
+    ],
+    "genotypes": "Two processed SNP views per crop, uploaded directly from the research server. Use samples.csv for material order. The views may overlap."
+  }
+}

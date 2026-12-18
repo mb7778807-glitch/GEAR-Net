@@ -1,0 +1,73 @@
+{
+  "crop": "faba",
+  "dtype": "float32",
+  "orientation": "markers_by_material",
+  "material_ids_sha256": "5980b1660e6bed2f7801e559f02a9b154c3188f0a3eccb15baf3f79256e15ad2",
+  "views": {
+    "position": {
+      "materials": 222,
+      "markers": 28931,
+      "annotations": "position_variants.csv.gz",
+      "annotations_sha256": "a88981dd1204729b84b9b73ac8c94f4badc2fbf5913e6584a4fa5b8066fa9dee",
+      "parts": [
+        {
+          "path": "position_000000_016000.npz",
+          "start": 0,
+          "stop": 16000,
+          "sha256": "f7a6adfc322f6d8e3d4549303ed2f968d07bbe0df69840cfd11247a1d5867834",
+          "bytes": 785813
+        },
+        {
+          "path": "position_016000_028931.npz",
+          "start": 16000,
+          "stop": 28931,
+          "sha256": "a47a58889bd5796c63563e36297feda28ef8efe25c1031908f386c64c5977991",
+          "bytes": 631107
+        }
+      ]
+    },
+    "marker": {
+      "materials": 222,
+      "markers": 80000,
+      "annotations": "marker_variants.csv.gz",
+      "annotations_sha256": "7d0e136814c73b2aa947abfb747645e5885e340fafa7a388fe8eab09c405b521",
+      "parts": [
+        {
+          "path": "marker_000000_016000.npz",
+          "start": 0,
+          "stop": 16000,
+          "sha256": "900324adc1fea1c40e2d072dd5393e7af6f6b600d436c034ad490a91ac990f55",
+          "bytes": 1088047
+        },
+        {
+          "path": "marker_016000_032000.npz",
+          "start": 16000,
+          "stop": 32000,
+          "sha256": "c7a76527b63ea4c43f3f9df2bad391ce1a9efab2477c1e6407aedc3a32cecc0c",
+          "bytes": 1088523
+        },
+        {
+          "path": "marker_032000_048000.npz",
+          "start": 32000,
+          "stop": 48000,
+          "sha256": "e44f981669b4e7d2d0e934d4a2bfc9fcea21d5e2b5f2c6c53d9395d23e4735b9",
+          "bytes": 1093223
+        },
+        {
+          "path": "marker_048000_064000.npz",
+          "start": 48000,
+          "stop": 64000,
+          "sha256": "69f64ec8035bb347269e8398fd936e4cdb2b275b4cf35a4c94e58c42c5bc8272",
+          "bytes": 1094425
+        },
+        {
+          "path": "marker_064000_080000.npz",
+          "start": 64000,
+          "stop": 80000,
+          "sha256": "03c5ffc60d40ffc513fe443a4b101946e652d6a8981f9af08000cd267ceaab9e",
+          "bytes": 1086799
+        }
+      ]
+    }
+  }
+}

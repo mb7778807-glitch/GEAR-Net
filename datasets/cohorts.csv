@@ -1,0 +1,6 @@
+crop,materials,traits,environments,observed_means,phenotype_columns,daily_rows,position_snps,marker_snps
+maize,5036,8,11,307721,72,1650,24583,80000
+faba,222,4,12,6761,33,1800,28931,80000
+apple,534,3,25,25794,54,9125,17458,80000
+wheat,312,3,7,3142,21,1050,9314,18845
+rice,449,4,10,5116,38,1500,8114,42708

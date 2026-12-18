@@ -1,0 +1,213 @@
+{
+  "provider": "NASA POWER",
+  "endpoint": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "attribution": "https://power.larc.nasa.gov/docs/acknowledgements/",
+  "notes": "Inclusive dates. Coordinates and windows describe the benchmark queries. Fresh API responses may differ from archived values.",
+  "faba": {
+    "community": "AG",
+    "time_standard": "LST",
+    "parameters": [
+      "T2M",
+      "T2M_MAX",
+      "GWETROOT",
+      "PRECTOTCORR",
+      "EVPTRNS",
+      "WS2M",
+      "RH2M",
+      "ALLSKY_SFC_PAR_TOT",
+      "CLRSKY_DAYS"
+    ],
+    "environments": [
+      {
+        "id": "AGVG001",
+        "latitude": 37.45535,
+        "longitude": -6.36358,
+        "start": "2019-12-02",
+        "original_end": "2020-07-01",
+        "end_150": "2020-04-29"
+      },
+      {
+        "id": "AGVG002",
+        "latitude": 37.45535,
+        "longitude": -6.36358,
+        "start": "2020-11-12",
+        "original_end": "2021-07-01",
+        "end_150": "2021-04-10"
+      },
+      {
+        "id": "GOET003",
+        "latitude": 51.495659,
+        "longitude": 9.926552,
+        "start": "2020-03-25",
+        "original_end": "2020-08-24",
+        "end_150": "2020-08-21"
+      },
+      {
+        "id": "SEJT002",
+        "latitude": 55.825156,
+        "longitude": 9.944274,
+        "start": "2020-04-09",
+        "original_end": "2020-09-09",
+        "end_150": "2020-09-05"
+      },
+      {
+        "id": "TEAG003",
+        "latitude": 52.862269,
+        "longitude": -6.915132,
+        "start": "2020-04-01",
+        "original_end": "2020-09-29",
+        "end_150": "2020-08-28"
+      },
+      {
+        "id": "AOFR004",
+        "latitude": 48.502389,
+        "longitude": 1.811,
+        "start": "2021-03-25",
+        "original_end": "2021-08-20",
+        "end_150": "2021-08-21"
+      },
+      {
+        "id": "AOFR003",
+        "latitude": 48.502389,
+        "longitude": 1.811,
+        "start": "2020-04-01",
+        "original_end": "2020-08-07",
+        "end_150": "2020-08-28"
+      },
+      {
+        "id": "NPZD004",
+        "latitude": 54.383064,
+        "longitude": 9.964178,
+        "start": "2021-04-02",
+        "original_end": "2021-08-23",
+        "end_150": "2021-08-29"
+      },
+      {
+        "id": "RAGT003",
+        "latitude": 50.722083,
+        "longitude": 2.977167,
+        "start": "2020-03-25",
+        "original_end": "2020-08-20",
+        "end_150": "2020-08-21"
+      },
+      {
+        "id": "RAGT004",
+        "latitude": 50.606978,
+        "longitude": 2.906386,
+        "start": "2021-03-11",
+        "original_end": "2021-08-20",
+        "end_150": "2021-08-07"
+      },
+      {
+        "id": "GOET004",
+        "latitude": 51.495263,
+        "longitude": 9.925898,
+        "start": "2021-03-30",
+        "original_end": "2021-08-25",
+        "end_150": "2021-08-26"
+      },
+      {
+        "id": "SEJT003",
+        "latitude": 55.825156,
+        "longitude": 9.944274,
+        "start": "2021-04-14",
+        "original_end": "2021-09-03",
+        "end_150": "2021-09-10"
+      }
+    ]
+  },
+  "rice": {
+    "parameters": [
+      "T2M",
+      "T2M_MAX",
+      "T2M_MIN",
+      "T2M_RANGE",
+      "T2MDEW",
+      "RH2M",
+      "PRECTOTCORR",
+      "ALLSKY_SFC_SW_DWN",
+      "WS2M",
+      "PS",
+      "GWETTOP",
+      "GWETROOT"
+    ],
+    "source_start": "1996-10-29",
+    "source_end": "2020-05-15",
+    "environments": [
+      {
+        "id": "2003_UEPL_20021113",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2002-11-13",
+        "end_150": "2003-04-11"
+      },
+      {
+        "id": "2004_UEPL_20031022",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2003-10-22",
+        "end_150": "2004-03-19"
+      },
+      {
+        "id": "2004_UEPL_20031023",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2003-10-23",
+        "end_150": "2004-03-20"
+      },
+      {
+        "id": "2004_UEPF_20031030",
+        "latitude": -30.4899,
+        "longitude": -57.1203,
+        "start": "2003-10-30",
+        "end_150": "2004-03-27"
+      },
+      {
+        "id": "2011_UEPL_20101101",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2010-11-01",
+        "end_150": "2011-03-30"
+      },
+      {
+        "id": "2011_UEPL_20101103",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2010-11-03",
+        "end_150": "2011-04-01"
+      },
+      {
+        "id": "2012_UEPL_20111021",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2011-10-21",
+        "end_150": "2012-03-18"
+      },
+      {
+        "id": "2013_UEPL_20121018",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2012-10-18",
+        "end_150": "2013-03-16"
+      },
+      {
+        "id": "2013_UEPL_20121027",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2012-10-27",
+        "end_150": "2013-03-25"
+      },
+      {
+        "id": "2014_UEPL_20131014",
+        "latitude": -33.2667,
+        "longitude": -54.1667,
+        "start": "2013-10-14",
+        "end_150": "2014-03-12"
+      }
+    ]
+  },
+  "terms": "https://registry.opendata.aws/nasa-power/",
+  "reference": "https://power.larc.nasa.gov/docs/referencing/",
+  "release": null,
+  "access_date": null
+}

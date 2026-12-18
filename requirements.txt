@@ -1,0 +1,8 @@
+# Reference compute environment. Select the appropriate PyTorch build for the host.
+numpy==2.0.2
+pandas==2.2.3
+scikit-learn==1.5.2
+torch==2.5.1
+# Optional raw-file readers for wheat, faba bean and spreadsheet inputs.
+pyarrow>=15
+openpyxl>=3.1
